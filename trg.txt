@@ -1,0 +1,1 @@
+compiler commande gcc /d/cpp/osandnetwork/fork1.c -o /d/cpp/osandnetwork/main.exe
